@@ -1,5 +1,5 @@
 [versions]
-kotest = "6.2.7"
+kotest = "6.3.0"
 kotlin = "2.5.0"
 ktlint = "1.8.0"
 
